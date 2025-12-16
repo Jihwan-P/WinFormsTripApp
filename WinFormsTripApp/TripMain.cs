@@ -17,7 +17,7 @@ namespace WinFormsTripApp
             // 앱 크기 설정 - system.drawing을 사용해 Size 구조체로 지정, 세로형 키오스크 형태로 지정
             this.Size = new Size(540, 960);
 
-            // 폼 테두리 스타일 설정 - FormBorderStyle 열거형 사용
+            // 폼 테두리 스타일 설정 - FormBorderStyle 열거형 사용, 테두리 없음으로 설정
             this.FormBorderStyle = FormBorderStyle.None;
 
             // 배경색 설정 - Color 구조체 사용, rgb값을 사용
@@ -26,6 +26,7 @@ namespace WinFormsTripApp
 
 
         // 크기 조절이 불가한 테두리를 만들기 위한 오버라이드 메서드
+        // OnPaint를 오버라이드해 사용해야 화면이 갱신될 때마다 테두리가 그려짐
         protected override void OnPaint(PaintEventArgs e)
         {
             base.OnPaint(e);
