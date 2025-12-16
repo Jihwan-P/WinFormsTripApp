@@ -11,10 +11,6 @@ namespace WinFormsTripApp
             // 폼 구성 요소 초기화
             InitializeComponent();
 
-
-            //================================================================================//
-            //=============================== 프로그램 창 설정 ===============================//
-
             // 시작 위치 설정 - 화면 중앙
             this.StartPosition = FormStartPosition.CenterScreen;
 
@@ -26,6 +22,29 @@ namespace WinFormsTripApp
 
             // 배경색 설정 - Color 구조체 사용, rgb값을 사용
             this.BackColor = Color.FromArgb(200, 240, 200);
+        }
+
+
+        // 크기 조절이 불가한 테두리를 만들기 위한 오버라이드 메서드
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            base.OnPaint(e);
+
+            // 테두리 색상
+            Color borderColor = Color.DarkGreen;
+            
+            // 테두리 두께
+            int borderThickness = 2;
+
+            // 테두리를 그리기 위한 펜 생성
+            using (Pen borderPen = new Pen(borderColor, borderThickness))
+            {
+                // 잘림 방지를 위해 펜의 위치를 안쪽으로 조정
+                borderPen.Alignment = System.Drawing.Drawing2D.PenAlignment.Inset;
+
+                // 화면 전체 크기에 맞는 사각형 테두리 그리기
+                e.Graphics.DrawRectangle(borderPen, this.ClientRectangle);
+            }
         }
     }
 }
