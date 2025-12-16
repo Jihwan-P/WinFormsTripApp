@@ -28,10 +28,44 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            btn_kor = new Button();
+            btn_eng = new Button();
+            SuspendLayout();
+            // 
+            // btn_kor
+            // 
+            btn_kor.Location = new Point(103, 316);
+            btn_kor.Name = "btn_kor";
+            btn_kor.Size = new Size(134, 84);
+            btn_kor.TabIndex = 0;
+            btn_kor.Text = "한국어";
+            btn_kor.UseVisualStyleBackColor = true;
+            btn_kor.Click += btn_kor_Click;
+            // 
+            // btn_eng
+            // 
+            btn_eng.Location = new Point(294, 316);
+            btn_eng.Name = "btn_eng";
+            btn_eng.Size = new Size(134, 84);
+            btn_eng.TabIndex = 0;
+            btn_eng.Text = "English";
+            btn_eng.UseVisualStyleBackColor = true;
+            btn_eng.Click += btn_eng_Click;
+            // 
+            // LanguageControl
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            Controls.Add(btn_eng);
+            Controls.Add(btn_kor);
+            Name = "LanguageControl";
+            Size = new Size(540, 960);
+            ResumeLayout(false);
         }
 
         #endregion
+
+        private Button btn_kor;
+        private Button btn_eng;
     }
 }

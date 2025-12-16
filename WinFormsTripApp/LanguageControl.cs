@@ -16,5 +16,15 @@ namespace WinFormsTripApp
         {
             InitializeComponent();
         }
+
+        private void btn_kor_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btn_eng_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
