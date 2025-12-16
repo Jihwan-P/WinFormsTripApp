@@ -1,4 +1,8 @@
-﻿namespace WinFormsTripApp
+﻿using System;
+using System.Windows.Forms;
+using System.Drawing;
+
+namespace WinFormsTripApp
 {
     partial class DestinationControl
     {

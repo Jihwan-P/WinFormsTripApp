@@ -1,4 +1,8 @@
-﻿namespace WinFormsTripApp
+﻿using System;
+using System.Windows.Forms;
+using System.Drawing;
+
+namespace WinFormsTripApp
 {
     partial class TripMain
     {
@@ -29,8 +33,8 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(540, 960);
+            this.AutoScaleMode = AutoScaleMode.Font;
+            this.ClientSize = new Size(540, 960);
             this.Text = "My Trip Manager";
         }
 
